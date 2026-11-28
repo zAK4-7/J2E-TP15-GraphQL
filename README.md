@@ -2,7 +2,21 @@
 
 TP 15 du cours *Architecture Microservices* — API GraphQL de gestion de comptes bancaires avec **Spring for GraphQL**, JPA et H2.
 
-![Requêtes et mutations GraphQL](screenshots/graphql-queries.png)
+## Query 1
+<img width="1852" height="912" alt="image" src="https://github.com/user-attachments/assets/5c82a854-1685-4567-bad3-6e49971f8749" />
+
+## Query 2
+<img width="1860" height="948" alt="image" src="https://github.com/user-attachments/assets/6fe0e296-d8fb-4967-9dfd-ab60a75e73c5" />
+
+## Query 3
+<img width="1858" height="947" alt="image" src="https://github.com/user-attachments/assets/aafc2f3c-6fa1-4623-8cea-df05d0ce1381" />
+
+## Mutation 1
+<img width="1862" height="947" alt="image" src="https://github.com/user-attachments/assets/c0c7d244-95c7-4959-b30e-dc7ae8aac116" />
+
+## Query 4
+<img width="1862" height="946" alt="image" src="https://github.com/user-attachments/assets/bcda5faa-a4a6-471b-a687-3e29ab7d9bb7" />
+
 
 ## Stack
 
